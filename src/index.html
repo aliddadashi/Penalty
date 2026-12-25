@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Penalty Football</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="app">
+
+        <!-- صفحه اصلی -->
+        <section id="mainMenu" class="screen active">
+
+            <h1>⚽ Penalty Football</h1>
+
+            <button onclick="startGame()">
+                شروع بازی
+            </button>
+
+            <button onclick="openSettings()">
+                تنظیمات
+            </button>
+
+        </section>
+
+
+        <!-- تنظیمات -->
+        <section id="settings" class="screen">
+
+            <h2>تنظیمات</h2>
+
+
+            <label>
+                نام بازیکن:
+            </label>
+
+            <input id="username" type="text" placeholder="نام خود را وارد کنید">
+
+
+            <label>
+                رنگ لباس:
+            </label>
+
+            <input id="playerColor" type="color" value="#0066ff">
+
+
+            <label>
+                درجه سختی:
+            </label>
+
+            <select id="difficulty">
+
+                <option value="easy">
+                    آسان
+                </option>
+
+                <option value="hard">
+                    سخت
+                </option>
+
+                <option value="veryHard">
+                    خیلی سخت
+                </option>
+
+            </select>
+
+
+            <button onclick="saveSettings()">
+                ذخیره
+            </button>
+
+
+            <button onclick="backMenu()">
+                بازگشت
+            </button>
+
+        </section>
+
+
+
+        <!-- صفحه بازی -->
+        <section id="game" class="screen">
+
+
+            <div id="stadium">
+
+                <div id="score">
+                    ۰ - ۰
+                </div>
+
+
+                <div id="field">
+
+
+                    <div id="goal">
+
+                        <div id="net"></div>
+
+                    </div>
+
+
+                    <div id="ball">
+                        ⚽
+                    </div>
+
+
+                    <div id="player">
+                        🧍
+                    </div>
+
+
+                    <div id="keeper">
+                        🧤
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div id="controls">
+
+                <button>
+                    شوت
+                </button>
+
+                <button onclick="pauseGame()">
+                    توقف
+                </button>
+
+                <button onclick="restartGame()">
+                    شروع دوباره
+                </button>
+
+            </div>
+
+
+        </section>
+
+
+
+
+        <!-- پایان بازی -->
+
+        <section id="result" class="screen">
+
+
+            <h1 id="resultText">
+
+            </h1>
+
+
+            <div id="stats">
+
+                آمار مسابقه
+
+            </div>
+
+
+            <button onclick="restartGame()">
+                بازی مجدد
+            </button>
+
+
+            <button onclick="backMenu()">
+                منوی اصلی
+            </button>
+
+
+            <button onclick="openSettings()">
+                تنظیمات
+            </button>
+
+
+        </section>
+
+
+    </div>
+
+
+    <script src="game.js"></script>
+
+</body>
+
+</html>
